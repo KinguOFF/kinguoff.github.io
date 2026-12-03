@@ -1,0 +1,44 @@
+baseURL = 'https://kinguoff.github.io/'
+locale = 'en'
+title = 'Kingu'
+theme = 'PaperMod'
+
+[params]
+mainSections = ['notes', 'posts']
+ShowBreadCrumbs = true
+
+[params.homeInfoParams]
+Title = 'Kingu'
+Content = 'Math notes and occasional blog posts.'
+
+[markup.goldmark.extensions.passthrough]
+enable = true
+
+[markup.goldmark.extensions.passthrough.delimiters]
+inline = [['\(', '\)']]
+block = [['$$', '$$']]
+
+[[menu.main]]
+name = 'Notes'
+pageRef = '/notes'
+weight = 10
+
+[[menu.main]]
+name = 'Posts'
+pageRef = '/posts'
+weight = 20
+
+[[menu.main]]
+name = 'Archive'
+pageRef = '/archive'
+weight = 30
+
+[[menu.main]]
+name = 'About'
+pageRef = '/about'
+weight = 40
+
+[[menu.main]]
+name = 'CV'
+pageRef = '/cv'
+weight = 50
