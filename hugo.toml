@@ -1,6 +1,6 @@
 baseURL = 'https://kinguoff.github.io/'
 locale = 'en'
-title = 'Kingu'
+title = 'LucaF'
 theme = 'PaperMod'
 
 [params]
@@ -8,7 +8,7 @@ mainSections = ['notes', 'posts']
 ShowBreadCrumbs = true
 
 [params.homeInfoParams]
-Title = 'Kingu'
+Title = 'LucaF'
 Content = 'Math notes and occasional blog posts.'
 
 [markup.goldmark.extensions.passthrough]

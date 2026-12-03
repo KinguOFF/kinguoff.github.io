@@ -1,4 +1,4 @@
-# Kingu's site
+# LucaF's site
 
 This site uses Hugo and the PaperMod theme.
 
