@@ -4,7 +4,7 @@ The site uses Hugo with local templates in `layouts/` and styles in `static/styl
 
 | What you are editing | Where it lives |
 | --- | --- |
-| About page | `content/about.md` |
+| About page | `content/_index.md` |
 | Blog posts | `content/notes/<post>.md` |
 | Math notes | `content/notes/<topic>/<note>.md` |
 | Topic descriptions | `content/notes/<topic>/_index.md` |

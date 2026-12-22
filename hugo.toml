@@ -11,10 +11,10 @@ block = [['$$', '$$']]
 
 [[menu.main]]
 name = 'About'
-pageRef = '/about'
+url = '/#about'
 weight = 10
 
 [[menu.main]]
 name = 'Notes'
-pageRef = '/notes'
+url = '/#notes'
 weight = 20

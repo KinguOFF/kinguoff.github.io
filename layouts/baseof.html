@@ -10,9 +10,11 @@
 </head>
 <body>
   <header>
+    {{ if .IsHome }}<h1>{{ site.Title }}</h1>{{ else }}
     <a class="brand" href="{{ site.Home.RelPermalink }}">
       {{ site.Title }}
     </a>
+    {{ end }}
     <nav>
       {{ range site.Menus.main }}
         <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
