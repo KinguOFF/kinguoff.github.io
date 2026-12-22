@@ -1,6 +1,6 @@
 # LucaF's site
 
-The site uses Hugo with local templates in `layouts/` and styles in `static/style.css`. Run `hugo server -D` to preview locally. GitHub Actions publishes pushes to `main`.
+The site uses Hugo with local templates in `layouts/` and styles in `assets/style.css`. Run `hugo server -D` to preview locally. GitHub Actions publishes pushes to `main`.
 
 | What you are editing | Where it lives |
 | --- | --- |
