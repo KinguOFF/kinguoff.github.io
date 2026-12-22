@@ -1,9 +1,11 @@
-:root { color-scheme: light; }
+:root {
+  color-scheme: light;
+  font-size: 125%;
+}
 body {
   background-color: rgb(213, 209, 173);
   color: #191911;
   margin: 0 15px 2rem 20px;
-  font-family: "Times New Roman", Times, serif;
   overflow-wrap: anywhere;
 }
 header { margin: 1.3rem 0; }
