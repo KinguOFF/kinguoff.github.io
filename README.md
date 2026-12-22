@@ -15,6 +15,15 @@ Give posts and notes a title and date. The homepage and Notes page list notes an
 
 ## Writing math
 
+To turn a LaTeX document into a post, install [Pandoc](https://pandoc.org/installing.html) and run this from the repository root. Choose a new output filename.
+
+```sh
+pandoc my-note.tex -f latex -t markdown --standalone --wrap=none \
+  --lua-filter=scripts/hugo-note.lua -o content/notes/my-note.md
+```
+
+The filter formats equations for Hugo and fills in a missing title or date using the filename and today's date. Preview with `hugo server -D` and check any figures or cross-references before publishing.
+
 Hugo renders TeX to MathML at build time. Use `\(...\)` inline and `$$` on separate lines for a displayed equation. See `content/notes/mathpost.md` or start with this example.
 
 ```markdown
