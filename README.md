@@ -1,19 +1,31 @@
 # LucaF's site
 
-This site uses Hugo and the PaperMod theme.
+The site uses Hugo with local templates in `layouts/` and styles in `static/style.css`. Run `hugo server -D` to preview locally. GitHub Actions publishes pushes to `main`.
 
 | What you are editing | Where it lives |
 | --- | --- |
 | About page | `content/about.md` |
-| CV | `content/cv.md` |
-| Blog posts | `content/posts/<post>.md` |
+| Blog posts | `content/notes/<post>.md` |
 | Math notes | `content/notes/<topic>/<note>.md` |
 | Topic descriptions | `content/notes/<topic>/_index.md` |
-| Notes landing page and topic links | `content/notes/_index.md` |
+| Notes landing page | `content/notes/_index.md` |
 | Archive page | `content/archive.md` |
 
-Give posts and notes a title and date in their YAML front matter. The archive lists them by date. For a new math topic, add its folder and an `_index.md` with a title, then link it from the Notes landing page. To keep an image next to an article, make a folder for the article, call the Markdown file `index.md`, and refer to the image by its filename.
+Give posts and notes a title and date. The homepage and Notes page list notes and posts together, newest first. The archive is a draft. For a new math topic, add its folder and an `_index.md` with a title. To keep an image next to an article, make a folder for the article, call the Markdown file `index.md`, and refer to the image by its filename.
 
-Set `math: true` in the front matter for pages with equations. Use `\(...\)` for inline math and `$$...$$` for display math.
+## Writing math
 
-After cloning, run `git submodule update --init` to fetch PaperMod. Run `hugo server -D` to preview locally. GitHub Actions publishes pushes to `main`.
+Hugo renders TeX to MathML at build time. Use `\(...\)` inline and `$$` on separate lines for a displayed equation. See `content/notes/mathpost.md` or start with this example.
+
+```markdown
+---
+title: Geometric Series
+date: 2026-12-22
+---
+
+For \(|r| < 1\), the series converges.
+
+$$
+\sum_{k=0}^{\infty} r^k = \frac{1}{1-r}.
+$$
+```

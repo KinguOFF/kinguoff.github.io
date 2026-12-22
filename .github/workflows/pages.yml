@@ -21,8 +21,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          submodules: true
       - name: Install Hugo
         env:
           HUGO_VERSION: '0.170.1'

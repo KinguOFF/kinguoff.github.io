@@ -1,6 +1,4 @@
 ---
-title: Math Notes
+title: Notes
+aliases: [/posts/]
 ---
-Browse notes by topic.
-
-- [Algebra]({{< relref "/notes/algebra" >}})

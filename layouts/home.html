@@ -1,0 +1,12 @@
+{{ define "main" }}
+  {{ with site.GetPage "/about" }}
+    <h1>About</h1>
+    {{ .Content }}
+  {{ end }}
+  {{ with site.GetPage "/notes" }}
+    <section>
+      <h2>{{ .Title }}</h2>
+      {{ partial "entries.html" .RegularPagesRecursive.ByDate.Reverse }}
+    </section>
+  {{ end }}
+{{ end }}

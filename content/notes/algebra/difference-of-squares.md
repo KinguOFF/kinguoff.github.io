@@ -1,7 +1,6 @@
 ---
 title: Difference of Squares
 date: 2026-12-03
-math: true
 tags: [algebra]
 ---
 The difference of two squares factors as
