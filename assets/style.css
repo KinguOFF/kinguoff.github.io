@@ -19,3 +19,38 @@ time { color: #474537; font-size: .9em; }
 .entries time { display: inline-block; margin-left: .5em; }
 .equation, pre { overflow-x: auto; padding: .75rem 0; }
 img { max-width: 100%; }
+
+article {
+  max-width: 72ch;
+  line-height: 1.55;
+}
+article h1, article h2 { line-height: 1.2; }
+article h2 { margin-top: 1.75em; }
+article blockquote {
+  margin: 1.5em 0;
+  padding: .1em 1em;
+  border-left: 3px solid #77734f;
+  background: rgb(255 255 255 / 15%);
+}
+article hr {
+  margin: 2em 0 1em;
+  border: 0;
+  border-top: 1px solid #928e70;
+}
+article hr + ol {
+  font-size: .9em;
+  padding-left: 1.5em;
+}
+article li + li { margin-top: .6em; }
+article .equation { padding: .35em 0; }
+.equation math { min-width: max-content; }
+
+/* Chromium ignores MathML column alignment in multi-line equations. */
+mtable[columnalign="right left"] > mtr > mtd:first-child {
+  text-align: right;
+  padding-right: 0;
+}
+mtable[columnalign$=" left"] > mtr > mtd:last-child {
+  text-align: left;
+  padding-left: 0;
+}
