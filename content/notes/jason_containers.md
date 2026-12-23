@@ -1,5 +1,6 @@
 ---
 title: Janson's Inequality
+date: 2026-12-22
 ---
 
 The task of determining \(\mathbb P( V_p \in \mathcal{I}(\mathcal{H}))\) appears naturally in many applications of the hypergraph containers, and one of the first tools avaiable in order to be able to say something about it is the Jason's Inequality. I will give a proof this inequality in a weaker form mostly as a way to force myself to actually remember how to prove it.

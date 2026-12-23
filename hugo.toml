@@ -1,6 +1,9 @@
 baseURL = 'https://kinguoff.github.io/'
 locale = 'en'
-title = 'LucaF'
+title = 'Luca Fujii'
+
+[params]
+subtitle = '藤井　星輝'
 
 [markup.goldmark.extensions.passthrough]
 enable = true
