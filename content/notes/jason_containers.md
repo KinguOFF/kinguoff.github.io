@@ -15,7 +15,7 @@ $$
 $$
 
 where \(\mu = \sum_{E \in E(\mathcal{H})}p^{|E|}\) and \(\delta = \sum_{A, B
-    \in E(\mathcal(H)), A \cap B \neq \null} p^{|A \cup B|}\).*
+    \in E(\mathcal(H)), A \cap B \neq \emptyset} p^{|A \cup B|}\).*
 :::
 
 :::: proof
@@ -25,7 +25,7 @@ By the chain rule,
 
 $$
 \begin{equation}
-\tag{I}\label{eq:product}
+\tag{I}
  \mathbb P\bigl(\forall i,\ E_i\nsubseteq V_p\bigr)
  =\prod_{i=1}^{m}\mathbb P\left(E_i\nsubseteq V_p\ \middle|\
                \bigcap_{j<i}\{E_j\nsubseteq V_p\}\right).
@@ -72,7 +72,7 @@ Consequently, (I) is bounded above by \(\exp(-\mu+\Delta/2)\).
  ◻
 ::::
 
-In the proof we used the silly bound of \(\frac{P(E)}{P(E \and F)} \ge 1\) which is true by Harris, so it could be a bit surprising that Jason's can give sharp bounds up to constants. This happens as in most applications the local event \(E\) is really small and does not influence the rest of the world to make it lose sharpness.
+In the proof we used the silly bound of \(\frac{P(E)}{P(E \cap F)} \ge 1\) which is true by Harris, so it could be a bit surprising that Jason's can give sharp bounds up to constants. This happens as in most applications the local event \(E\) is really small and does not influence the rest of the world to make it lose sharpness.
 
 It is worth noting that the distribution of \(V_p\) could have been arbitrary with the same proof following.
 
@@ -98,7 +98,6 @@ Equipped with Jason's one may reinterpret the condition of classical containers 
 
 $$
 \begin{equation}
-\label{eq:container}
   \Delta_\ell(\mathcal H)\lesssim p^{\ell-1}\frac{e(\mathcal H)}{v(\mathcal H)},
   \qquad \forall\,\ell\in\{2,\ldots,r\},
 \end{equation}
@@ -121,7 +120,6 @@ Janson's inequality also gives
 
 $$
 \begin{equation}
-\label{eq:janson}
  \mathbb P\bigl(V_p\in\mathcal I(\mathcal H)\bigr)
  \leq \exp\left(-\frac{\mu^2}{2\Delta^*}\right),
 \end{equation}
