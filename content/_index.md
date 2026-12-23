@@ -1,5 +1,5 @@
 ---
-title: LucaF
+title: Luca Fujii
 aliases: [/about/]
 ---
-I'm LucaF. This is where I keep my math notes and blog posts.
+This is where I keep some notes.
